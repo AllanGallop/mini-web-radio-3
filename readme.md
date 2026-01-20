@@ -1,10 +1,12 @@
-![Feature_Image](.github/images/feature.png)
+
 
 # Mini Web Radio 3
 
-Originally designed as a charity project, the MWR is a simple internet radio based on the ESP32 microcontroller. Version 2 builds upon the [original project](https://github.com/AllanGallop/mini-web-radio) introducing stereo audio, supporting multiple channels and utilises a custom PCB with (mostly) surface mount components. Version 3 introduces a better audio design, USB-C capability and mordernised power management.
+Originally designed as a charity project, the MWR is a simple internet radio based on the ESP32 microcontroller. [Version 2](https://github.com/AllanGallop/mini-web-radio-2) builds upon the [original project](https://github.com/AllanGallop/mini-web-radio) introducing stereo audio, supporting multiple channels and utilises a custom PCB with (mostly) surface mount components. Version 3 introduces a better audio design, USB-C capability and mordernised power management.
 
 > Be warned, This project is still in the prototype phase
+
+> 5Ghz wi-fi compatible via [backpack](https://github.com/AllanGallop/mini-web-radio-5ghz-backpack) 
 
 ## Hardware
 
